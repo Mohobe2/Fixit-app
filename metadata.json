@@ -1,0 +1,5 @@
+{
+  "name": "FixIt Now - Admin Panel",
+  "description": "A comprehensive web-based admin panel for the FixIt Now service marketplace. It provides tools for overseeing operations, analyzing business metrics, managing users and content, and optimizing the platform.",
+  "requestFramePermissions": []
+}
